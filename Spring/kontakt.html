@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kontakt🌸</title>
+
+    <link rel="stylesheet" href="Spring-Design.css">
+</head>
+<body>
+
+<header>
+    <h1>Kontakt</h1>
+    <nav>
+        <a href="index.html">Startseite</a>
+        <a href="kontakt.html">Kontakt</a>
+    </nav>
+</header>
+
+<section class="kontakt-section">
+
+    <h2>Kontakt</h2>
+
+    <form onsubmit="return pruefeFormular()">
+
+        <input type="text" id="name" placeholder="Dein Name">
+        <input type="email" id="email" placeholder="Deine Email">
+        <textarea id="nachricht" placeholder="Deine Nachricht"></textarea>
+
+        <button type="submit">Send</button>
+
+    </form>
+
+    <p id="feedback"></p>
+
+</section>
+
+<script src="contact.js"></script>
+
+</body>
+</html>
